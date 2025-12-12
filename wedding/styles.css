@@ -1,0 +1,107 @@
+body{
+  font-family:Arial, sans-serif;
+  background:#c9fdff;
+  margin:0;
+}
+
+h1{
+  margin-bottom: 15px;
+  color: black;
+  font-family: "Imperial Script", cursive;
+  font-size:2rem;
+  line-height:1.75;
+  font-weight:bold;
+}
+
+#result{
+  margin-top:20px;
+  font-size:18px;
+  color:dimgray;
+}
+
+button{
+  padding:10px 20px;
+  background-color:#badbd8;
+  color:#002742;
+  border:none;
+  border-radius:8px;
+  font-size:16px;
+  cursor:pointer;
+  margin-top:10px;
+}
+
+button:hover{
+  background-color:#3cff9e
+}
+.container{
+  background:#f7e6ff;
+  padding:60px 80px;
+  border-radius:20px;
+  box-shadow:0 4px 20px rgba(0, 0, 0, 0.15);
+  max-width: 700px;
+  min-height: 350px;
+  margin: 60px auto;
+  margin-top:60px;
+  text-align:center;
+}
+
+.carousel-item img {
+  max-height: none;
+  object-fit: cover;
+}
+
+.carousel-item{
+  padding:7% 15%;
+}
+
+#tabletheme{
+  text-align: center;
+  background-color: #fff4c7;
+  margin-top: 80px; 
+}
+
+.table-image{
+  width:50%;
+  border-radius:50%;
+  margin:10px;
+}
+
+
+.imperial-script-regular {
+  font-family: "Imperial Script", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+h2{
+  font-family: "Imperial Script", cursive;
+  color: black;
+  font-size: 1.5;
+  font-weight: lighter;
+  text-align: center;
+}
+
+.navbar-brand{
+  font-family: "Imperial Script", cursive;
+  font-size: 2rem;
+  font-weight: 400;
+  padding:0;
+
+}
+
+.navbar{
+  background-color: dark lightskyblue;
+}
+
+#footer{
+  padding:7% 15%;
+  text-align: center;
+  font-family:'Times New Roman', Times, serif
+}
+
+.social-icon{
+  margin:20px 10px;
+  color: black;
+}
+

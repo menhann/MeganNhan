@@ -1,0 +1,155 @@
+.container {
+  width: 70%;
+  margin: auto;
+  text-align: center;
+}
+
+.dice {
+  text-align: center;
+  display: inline-block;
+
+}
+
+body {
+  background-color: #d9ffcc;
+  font-family: "Sixtyfour", sans-serif;
+}
+
+h1 {
+  margin: 30px;
+  text-shadow: 5px 0 #232931;
+  font-size: 2rem;
+  font-weight: 500;
+  color: #3cc6d0;
+  font-family:"Nabla", sans-serif ;
+}
+
+h2, h3 {
+  margin: 30px;
+  font-size: 1rem;
+  font-weight: 300;
+  color: #3cc6d0;
+  font-family: "Sixtyfour", sans-serif;
+}
+
+h3 {
+  margin: 30px;
+  text-shadow: 3px 0 #232931;
+  font-size: 1rem;
+  font-weight: 300;
+  color: #d698c7;
+  font-family:"Sixtyfour", sans-serif ;
+}
+
+h4 {  
+  color: black;
+  font-family: 'Roboto', sans-serif;
+  text-align: center;
+  margin: top 90px;
+}
+
+h6 {
+  color: gray;
+  font-family: 'Roboto', sans-serif;
+  text-align: center;
+  margin: top 90px;
+}
+
+p {
+  color: black;
+  font-weight: light;
+  font-size:1rem;
+  font-family: "Orbitron", sans-serif;
+
+}
+
+img {
+  width: 50%;
+  background-color: #479733;
+  border-radius: 30%;
+  mix-blend-mode: hard-light;
+}
+
+
+.myBtn {
+  margin: 30px;
+  padding:10px 20px;
+  background-color:#badbd8;
+  color:#002742;
+  border:none;
+  border-radius:8px;
+  font-size:16px;
+  cursor:pointer;
+
+}
+
+outcome{
+  font-weight: bold;
+  font-size: 4rem
+}
+
+.myBtn:hover{
+  background-color: yellow;
+}
+
+
+footer {
+  margin-top: 5%;
+  color: gray;
+  text-align: center;
+  font-family: 'Roboto', sans-serif;
+}
+
+
+.sixtyfour {
+  font-family: "Sixtyfour", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings:
+    "BLED" 0,
+    "SCAN" 0;
+}
+
+
+.nabla{
+  font-family: "Nabla", system-ui;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings:
+    "EDPT" 100,
+    "EHLT" 12;
+}
+
+#games{
+  text-align: center;
+  background-color: #ffc7f4;
+  margin-top: 80px; 
+}
+
+.carousel-item img {
+  max-height: none;
+  object-fit: cover;
+}
+
+.carousel-item{
+  padding:5% 13%;
+}
+
+.game-image{
+  width:25%;
+  border-radius:10%;
+  margin:10px;
+}
+
+.orbitron {
+  font-family: "Orbitron", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+}
+
+.social-icon{
+  margin:20px 10px;
+}
